@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playing Cards</title>
+<style>
+  /* Tasks 8, 9, 10, 11 */
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Tasks 12, 13 */
+.card {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Task 14 */
+.left {
+  align-self: flex-start;
+}
+
+/* Tasks 15, 17, 18 */
+.middle {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+}
+
+/* Task 16 */
+.right {
+  align-self: flex-end;
+}
+
+
+  </style>
+</head>
+
+<body>
+<main id="playing-cards">
+  <!-- Card 1 -->
+  <div class="card">
+    <div class="left">♠</div>
+    <div class="middle">♠</div>
+    <div class="right">♠</div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card">
+    <div class="left">♥</div>
+    <div class="middle">♥</div>
+    <div class="right">♥</div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card">
+    <div class="left">♣</div>
+    <div class="middle">♣</div>
+    <div class="right">♣</div>
+  </div>
+</main>
+
+</body>
+
+</html>
